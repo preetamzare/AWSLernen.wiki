@@ -5,6 +5,9 @@ Putting some notes 📝
 
 Let's start.
 
+[S3 Basics](https://github.com/preetamzare/AWSLernen/wiki/S3-Basics)
+
+
 # VPC Basics
 
 A network access control list (ACL) is an **optional layer** of security for your VPC that

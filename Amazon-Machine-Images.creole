@@ -1,6 +1,7 @@
-* AMI can only be used in one region. This means they are region specific. So in case you wish to create AMI, you must create per region. Every region has its own AMI ID.
+* AMI can only be used in one region. 
+* This means they are region specific. So in case you wish to create AMI, you must create per region. Every region has its own AMI ID.
 * AMI Baking: creating an AMI from a configuration instance.
 * An AMI **cannot** be edited. If you need to update an AMI, launch an instance, make changes, then make new AMI. Think of it as VMware Template
-* Can be **copied** between regions
+* AMI Can be **copied** between regions
 * AMI is owned by the account / ID who has created it. Only he can change the permission AMI (Public or Private)
-* Billing is for the storage capacity for the EBS snapshots the AMI references.
+* Billing is for the storage used by the EBS snapshots. Simpler way - you are charged for what you use but NOT for what is allocated.
